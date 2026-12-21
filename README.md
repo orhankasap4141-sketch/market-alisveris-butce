@@ -1,1 +1,1 @@
-# market-alisveris-butce
+# market alışverişlistesi ve bütçe sistemi
