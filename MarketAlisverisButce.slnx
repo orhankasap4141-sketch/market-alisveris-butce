@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MarketAlisverisButce.BLL/MarketAlisverisButce.BLL.csproj" />
+  <Project Path="MarketAlisverisButce.DAL/MarketAlisverisButce.DAL.csproj" />
+  <Project Path="MarketAlisverisButce.Entities/MarketAlisverisButce.Entities.csproj" />
+  <Project Path="MarketAlisverisButce.UI/MarketAlisverisButce.UI.csproj" />
+</Solution>
