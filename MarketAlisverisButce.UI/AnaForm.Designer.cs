@@ -28,12 +28,97 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "AnaForm";
+            components = new System.ComponentModel.Container();
+            btnCuzdan = new Button();
+            btnListe = new Button();
+            btnHarcama = new Button();
+            btnBildirimTest = new Button();
+            lblozet = new Label();
+            notifyIcon1 = new NotifyIcon(components);
+            timer1 = new System.Windows.Forms.Timer(components);
+            SuspendLayout();
+            // 
+            // btnCuzdan
+            // 
+            btnCuzdan.Location = new Point(30, 12);
+            btnCuzdan.Name = "btnCuzdan";
+            btnCuzdan.Size = new Size(94, 29);
+            btnCuzdan.TabIndex = 0;
+            btnCuzdan.Text = "Cüzdan";
+            btnCuzdan.UseVisualStyleBackColor = true;
+            btnCuzdan.Click += btnCuzdan_Click;
+
+            // 
+            // btnListe
+            // 
+            btnListe.Location = new Point(149, 12);
+            btnListe.Name = "btnListe";
+            btnListe.Size = new Size(94, 29);
+            btnListe.TabIndex = 1;
+            btnListe.Text = "Alışveriş Listesi";
+            btnListe.UseVisualStyleBackColor = true;
+            // 
+            // btnHarcama
+            // 
+            btnHarcama.Location = new Point(261, 12);
+            btnHarcama.Name = "btnHarcama";
+            btnHarcama.Size = new Size(94, 29);
+            btnHarcama.TabIndex = 2;
+            btnHarcama.Text = "Harcama";
+            btnHarcama.UseVisualStyleBackColor = true;
+            // 
+            // btnBildirimTest
+            // 
+            btnBildirimTest.Location = new Point(370, 12);
+            btnBildirimTest.Name = "btnBildirimTest";
+            btnBildirimTest.Size = new Size(94, 29);
+            btnBildirimTest.TabIndex = 3;
+            btnBildirimTest.Text = "Bildirim Testi";
+            btnBildirimTest.UseVisualStyleBackColor = true;
+            // 
+            // lblozet
+            // 
+            lblozet.AutoSize = true;
+            lblozet.Location = new Point(261, 96);
+            lblozet.Name = "lblozet";
+            lblozet.Size = new Size(50, 20);
+            lblozet.TabIndex = 4;
+            lblozet.Text = "label1";          
+            // 
+            // notifyIcon1
+            // 
+            notifyIcon1.Text = "notifyIcon1";
+            notifyIcon1.Visible = true;
+            // 
+            // timer1
+            // 
+            timer1.Interval = 60000;
+            // 
+            // AnaForm
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(800, 450);
+            Controls.Add(lblozet);
+            Controls.Add(btnBildirimTest);
+            Controls.Add(btnHarcama);
+            Controls.Add(btnListe);
+            Controls.Add(btnCuzdan);
+            Name = "AnaForm";
+            Text = "AnaForm";
+            
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private Button btnCuzdan;
+        private Button btnListe;
+        private Button btnHarcama;
+        private Button btnBildirimTest;
+        private Label lblozet;
+        private NotifyIcon notifyIcon1;
+        private System.Windows.Forms.Timer timer1;
     }
 }
