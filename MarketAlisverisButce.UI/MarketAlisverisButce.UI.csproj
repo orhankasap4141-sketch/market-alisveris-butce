@@ -10,6 +10,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\MarketAlisverisButce.BLL\MarketAlisverisButce.BLL.csproj" />
+    <ProjectReference Include="..\MarketAlisverisButce.DAL\MarketAlisverisButce.DAL.csproj" />
     <ProjectReference Include="..\MarketAlisverisButce.Entities\MarketAlisverisButce.Entities.csproj" />
   </ItemGroup>
 

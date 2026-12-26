@@ -424,4 +424,9 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
-/MarketAlisverisButce.BLL/Class1.cs
+bin/
+obj/
+.vs/
+appsettings.json
+appsettings.example.json
+
