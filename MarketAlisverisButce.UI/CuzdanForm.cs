@@ -35,6 +35,11 @@ namespace MarketAlisverisButce.UI
             MessageBox.Show(sonuc.Mesaj, sonuc.Basarili ? "Bilgi" : "Uyarı");
             Goster();
         }
+
+        private void CuzdanForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 

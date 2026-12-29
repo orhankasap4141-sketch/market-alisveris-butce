@@ -1,5 +1,4 @@
-﻿-- Kurulum betigi: market alisveris listesi ve butce sistemi
--- Calistirmadan once sema adini kendi numaranizla degistirin.
+﻿
 
 USE db_132530013;
 

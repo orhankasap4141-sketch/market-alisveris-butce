@@ -68,7 +68,7 @@
             Controls.Add(lblBilgi);
             Name = "CuzdanForm";
             Text = "CuzdanForm";
-
+            Load += CuzdanForm_Load;
             ResumeLayout(false);
             PerformLayout();
         }
