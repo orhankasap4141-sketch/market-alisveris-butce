@@ -68,7 +68,7 @@ namespace MarketAlisverisButce.UI
 
         private void txtUrunAdi_TextChanged(object sender, EventArgs e)
         {
-            
+
         }
 
         private void txtArama_TextChanged(object sender, EventArgs e)
@@ -87,7 +87,7 @@ namespace MarketAlisverisButce.UI
 
         private void txtTutar_TextChanged(object sender, EventArgs e)
         {
-            
+
         }
 
         private void dtpBas_ValueChanged(object sender, EventArgs e)
@@ -98,6 +98,11 @@ namespace MarketAlisverisButce.UI
         private void dtpBit_ValueChanged(object sender, EventArgs e)
         {
             Yenile();
+        }
+
+        private void HarcamaForm_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

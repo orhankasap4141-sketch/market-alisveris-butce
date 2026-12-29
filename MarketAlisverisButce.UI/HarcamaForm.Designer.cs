@@ -133,6 +133,7 @@
             Controls.Add(btnHarcamaYap);
             Name = "HarcamaForm";
             Text = "HarcamaForm";
+            Load += HarcamaForm_Load;
             ((System.ComponentModel.ISupportInitialize)dgvHarcamalar).EndInit();
             ResumeLayout(false);
             PerformLayout();
