@@ -60,5 +60,10 @@ namespace MarketAlisverisButce.UI
         }
 
         private void Filtre_Changed(object sender, EventArgs e) => Yenile();
+
+        private void dgvHarcamalar_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }

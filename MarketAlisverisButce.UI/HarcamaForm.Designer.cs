@@ -77,7 +77,6 @@
             dtpBas.Name = "dtpBas";
             dtpBas.Size = new Size(250, 27);
             dtpBas.TabIndex = 4;
-            
             // 
             // dtpBit
             // 
@@ -101,6 +100,7 @@
             dgvHarcamalar.RowHeadersWidth = 51;
             dgvHarcamalar.Size = new Size(519, 457);
             dgvHarcamalar.TabIndex = 7;
+            dgvHarcamalar.CellContentClick += dgvHarcamalar_CellContentClick;
             // 
             // lblKalan
             // 
