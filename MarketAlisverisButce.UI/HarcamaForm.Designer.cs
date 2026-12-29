@@ -1,0 +1,153 @@
+﻿namespace MarketAlisverisButce.UI
+{
+    partial class HarcamaForm
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            btnHarcamaYap = new Button();
+            cmbUrun = new ComboBox();
+            txtUrunAdi = new TextBox();
+            txtTutar = new TextBox();
+            dtpBas = new DateTimePicker();
+            dtpBit = new DateTimePicker();
+            txtArama = new TextBox();
+            dgvHarcamalar = new DataGridView();
+            lblKalan = new Label();
+            ((System.ComponentModel.ISupportInitialize)dgvHarcamalar).BeginInit();
+            SuspendLayout();
+            // 
+            // btnHarcamaYap
+            // 
+            btnHarcamaYap.Location = new Point(41, 171);
+            btnHarcamaYap.Name = "btnHarcamaYap";
+            btnHarcamaYap.Size = new Size(138, 34);
+            btnHarcamaYap.TabIndex = 0;
+            btnHarcamaYap.Text = "HarcamaYap";
+            btnHarcamaYap.UseVisualStyleBackColor = true;
+            btnHarcamaYap.Click += btnHarcamaYap_Click_1;
+            // 
+            // cmbUrun
+            // 
+            cmbUrun.FormattingEnabled = true;
+            cmbUrun.Location = new Point(28, 12);
+            cmbUrun.Name = "cmbUrun";
+            cmbUrun.Size = new Size(151, 28);
+            cmbUrun.TabIndex = 1;
+            cmbUrun.SelectedIndexChanged += cmbUrun_SelectedIndexChanged_1;
+            // 
+            // txtUrunAdi
+            // 
+            txtUrunAdi.Location = new Point(41, 67);
+            txtUrunAdi.Name = "txtUrunAdi";
+            txtUrunAdi.Size = new Size(125, 27);
+            txtUrunAdi.TabIndex = 2;
+            txtUrunAdi.TextChanged += txtUrunAdi_TextChanged;
+            // 
+            // txtTutar
+            // 
+            txtTutar.Location = new Point(41, 119);
+            txtTutar.Name = "txtTutar";
+            txtTutar.Size = new Size(125, 27);
+            txtTutar.TabIndex = 3;
+            txtTutar.TextChanged += txtTutar_TextChanged;
+            // 
+            // dtpBas
+            // 
+            dtpBas.Location = new Point(41, 233);
+            dtpBas.Name = "dtpBas";
+            dtpBas.Size = new Size(250, 27);
+            dtpBas.TabIndex = 4;
+            dtpBas.ValueChanged += dtpBas_ValueChanged;
+            // 
+            // dtpBit
+            // 
+            dtpBit.Location = new Point(41, 279);
+            dtpBit.Name = "dtpBit";
+            dtpBit.Size = new Size(250, 27);
+            dtpBit.TabIndex = 5;
+            dtpBit.ValueChanged += dtpBit_ValueChanged;
+            // 
+            // txtArama
+            // 
+            txtArama.Location = new Point(41, 327);
+            txtArama.Name = "txtArama";
+            txtArama.Size = new Size(125, 27);
+            txtArama.TabIndex = 6;
+            txtArama.TextChanged += txtArama_TextChanged;
+            // 
+            // dgvHarcamalar
+            // 
+            dgvHarcamalar.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvHarcamalar.Location = new Point(409, 67);
+            dgvHarcamalar.Name = "dgvHarcamalar";
+            dgvHarcamalar.RowHeadersWidth = 51;
+            dgvHarcamalar.Size = new Size(519, 457);
+            dgvHarcamalar.TabIndex = 7;
+            // 
+            // lblKalan
+            // 
+            lblKalan.AutoSize = true;
+            lblKalan.Location = new Point(45, 376);
+            lblKalan.Name = "lblKalan";
+            lblKalan.Size = new Size(50, 20);
+            lblKalan.TabIndex = 8;
+            lblKalan.Text = "label1";
+            // 
+            // HarcamaForm
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(929, 520);
+            Controls.Add(lblKalan);
+            Controls.Add(dgvHarcamalar);
+            Controls.Add(txtArama);
+            Controls.Add(dtpBit);
+            Controls.Add(dtpBas);
+            Controls.Add(txtTutar);
+            Controls.Add(txtUrunAdi);
+            Controls.Add(cmbUrun);
+            Controls.Add(btnHarcamaYap);
+            Name = "HarcamaForm";
+            Text = "HarcamaForm";
+            ((System.ComponentModel.ISupportInitialize)dgvHarcamalar).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Button btnHarcamaYap;
+        private ComboBox cmbUrun;
+        private TextBox txtUrunAdi;
+        private TextBox txtTutar;
+        private DateTimePicker dtpBas;
+        private DateTimePicker dtpBit;
+        private TextBox txtArama;
+        private DataGridView dgvHarcamalar;
+        private Label lblKalan;
+    }
+}
