@@ -57,6 +57,8 @@
             btnKaydet.TabIndex = 2;
             btnKaydet.Text = "Kaydet";
             btnKaydet.UseVisualStyleBackColor = true;
+            btnKaydet.Click += btnKaydet_Click;
+
             // 
             // CuzdanForm
             // 
@@ -68,7 +70,6 @@
             Controls.Add(lblBilgi);
             Name = "CuzdanForm";
             Text = "CuzdanForm";
-
             ResumeLayout(false);
             PerformLayout();
         }
