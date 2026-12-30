@@ -6,8 +6,25 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="veritabani.sql.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MySqlConnector" Version="3.0.0" />
+  </ItemGroup>
+
 <ItemGroup>
     <ProjectReference Include="..\MarketAlisverisButce.Entities\MarketAlisverisButce.Entities.csproj" />
   </ItemGroup>
+
+<ItemGroup>
+  <None Update="appsettings.example.json">
+    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+  </None>
+  <None Update="appsettings.json">
+    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+  </None>
+</ItemGroup>
 
 </Project>
