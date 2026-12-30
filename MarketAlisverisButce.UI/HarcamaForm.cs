@@ -61,9 +61,43 @@ namespace MarketAlisverisButce.UI
 
         private void Filtre_Changed(object sender, EventArgs e) => Yenile();
 
-        private void dgvHarcamalar_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        private void cmbUrun_SelectedIndexChanged_1(object sender, EventArgs e)
+        {
+            if (cmbUrun.SelectedItem is ListeUrunu u && u.Id != 0) txtUrunAdi.Text = u.Ad;
+        }
+
+        private void txtUrunAdi_TextChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void txtArama_TextChanged(object sender, EventArgs e)
+        {
+            Yenile();
+        }
+
+        private void btnHarcamaYap_Click_1(object sender, EventArgs e)
+        {
+            if (!decimal.TryParse(txtTutar.Text, out var tutar)) { MessageBox.Show("Tutar sayı olmalı."); return; }
+            int? urunId = cmbUrun.SelectedItem is ListeUrunu u && u.Id != 0 ? u.Id : null;
+            var sonuc = _servis.HarcamaYap(txtUrunAdi.Text, tutar, urunId);
+            MessageBox.Show(sonuc.Mesaj, sonuc.Basarili ? "Bilgi" : "Uyarı");
+            if (sonuc.Basarili) { UrunleriYukle(); Yenile(); }
+        }
+
+        private void txtTutar_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dtpBas_ValueChanged(object sender, EventArgs e)
+        {
+            Yenile();
+        }
+
+        private void dtpBit_ValueChanged(object sender, EventArgs e)
+        {
+            Yenile();
         }
 
         private void HarcamaForm_Load(object sender, EventArgs e)

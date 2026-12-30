@@ -48,6 +48,7 @@
             btnHarcamaYap.TabIndex = 0;
             btnHarcamaYap.Text = "HarcamaYap";
             btnHarcamaYap.UseVisualStyleBackColor = true;
+            btnHarcamaYap.Click += btnHarcamaYap_Click_1;
             // 
             // cmbUrun
             // 
@@ -56,6 +57,7 @@
             cmbUrun.Name = "cmbUrun";
             cmbUrun.Size = new Size(151, 28);
             cmbUrun.TabIndex = 1;
+            cmbUrun.SelectedIndexChanged += cmbUrun_SelectedIndexChanged_1;
             // 
             // txtUrunAdi
             // 
@@ -63,6 +65,7 @@
             txtUrunAdi.Name = "txtUrunAdi";
             txtUrunAdi.Size = new Size(125, 27);
             txtUrunAdi.TabIndex = 2;
+            txtUrunAdi.TextChanged += txtUrunAdi_TextChanged;
             // 
             // txtTutar
             // 
@@ -70,6 +73,7 @@
             txtTutar.Name = "txtTutar";
             txtTutar.Size = new Size(125, 27);
             txtTutar.TabIndex = 3;
+            txtTutar.TextChanged += txtTutar_TextChanged;
             // 
             // dtpBas
             // 
@@ -77,6 +81,7 @@
             dtpBas.Name = "dtpBas";
             dtpBas.Size = new Size(250, 27);
             dtpBas.TabIndex = 4;
+            dtpBas.ValueChanged += dtpBas_ValueChanged;
             // 
             // dtpBit
             // 
@@ -84,6 +89,7 @@
             dtpBit.Name = "dtpBit";
             dtpBit.Size = new Size(250, 27);
             dtpBit.TabIndex = 5;
+            dtpBit.ValueChanged += dtpBit_ValueChanged;
             // 
             // txtArama
             // 
@@ -91,6 +97,7 @@
             txtArama.Name = "txtArama";
             txtArama.Size = new Size(125, 27);
             txtArama.TabIndex = 6;
+            txtArama.TextChanged += txtArama_TextChanged;
             // 
             // dgvHarcamalar
             // 
@@ -100,7 +107,6 @@
             dgvHarcamalar.RowHeadersWidth = 51;
             dgvHarcamalar.Size = new Size(519, 457);
             dgvHarcamalar.TabIndex = 7;
-            dgvHarcamalar.CellContentClick += dgvHarcamalar_CellContentClick;
             // 
             // lblKalan
             // 
