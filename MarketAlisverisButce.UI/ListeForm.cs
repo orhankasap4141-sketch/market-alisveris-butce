@@ -13,8 +13,7 @@ namespace MarketAlisverisButce.UI
 {
     public partial class ListeForm : Form
     {
-        public ListeForm()
-        { }
+        
             private readonly ListeUrunuServisi _servis = new ListeUrunuServisi(new ListeUrunuDeposu());
 
         public ListeForm()
