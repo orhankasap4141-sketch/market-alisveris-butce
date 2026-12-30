@@ -65,6 +65,7 @@
             btnHarcama.TabIndex = 2;
             btnHarcama.Text = "Harcama";
             btnHarcama.UseVisualStyleBackColor = true;
+            btnHarcama.Click += btnHarcama_Click;
             // 
             // btnBildirimTest
             // 
