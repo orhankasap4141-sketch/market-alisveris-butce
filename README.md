@@ -34,3 +34,41 @@ v0.9	 30.12.2026  GunlukMesaj namespace hatası düzeltildi	                    
 v0.10	 30.12.2026  Harcama modülü arayüzü ve servis düzenlemesi	                                  Ayça	               #17
 v0.11  30.12.2026  Özellik 2 alışveriş listesi güncellendi	                                      Orhan	               #18
 v1.0	             Modüller birleştirildi, derleme hataları giderildi, test senaryoları çalıştırıldı	Orhan, Esin, Ayça, Kardelen	—
+
+Kurulum
+1. Gereksinimler
+Visual Studio (Masaüstü geliştirme ve .NET iş yükü)
+.NET 8 SDK
+MySQL ve MySQL Workbench
+Bu üçü kurulu olmadan proje açılmaz. Visual Studio derler, .NET SDK kodu çalıştırır, MySQL Server verileri tutar, Workbench ise veritabanını yönetmene yarar.
+
+2. Depoyu indirme
+git clone https://github.com/orhankasap4141-sketch/market-alisveris-butce.git
+Bu komut projenin bütün dosyalarını bilgisayarına indirir. Git kurulu değilse önce onu kurmalısın.
+
+3. Veritabanını oluşturma
+MySQL Workbench'i aç, MarketAlisverisButce.DAL/kurulum.sql dosyasını açıp çalıştır. Betik veritabanını ve Cuzdan, ListeUrunu, Harcama tablolarını oluşturur.
+kurulum.sql bir kez çalıştırılır. Veritabanı ortak sunucuda duruyorsa, kuran kişi dışındakilerin bu adımı tekrar yapmasına gerek yoktur; yalnızca bir sonraki adımdaki bağlantı ayarını kendi bilgisayarlarına girmeleri yeter.
+
+## Örnek Ayar Dosyası
+
+`MarketAlisverisButce.DAL` klasöründe iki ayar dosyası bulunur:
+
+| Dosya | Depoya gider mi | İçeriği |
+|---|---|---|
+| `appsettings.example.json` | Evet | Boş şablon; yalnızca alanların biçimini gösterir |
+| `appsettings.json` | Hayır (`.gitignore` içinde) | Gerçek bağlantı bilgileri; herkes kendi bilgisayarında tutar |
+
+### Nasıl doldurulur
+
+1. `appsettings.example.json` dosyasını kopyalayın.
+2. Aynı klasöre `appsettings.json` adıyla yapıştırın.
+3. İçindeki alanları kendi MySQL kurulumunuza göre doldurun:
+
+```json
+{
+  "ConnectionStrings": {
+    "MarketButce": "Server=172.21.54.250;Port=30606;Database=db_132530013;User=132530013;Password=SIFRENIZ;"
+  }
+}
+
