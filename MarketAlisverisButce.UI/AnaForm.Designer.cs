@@ -33,9 +33,9 @@
             btnListe = new Button();
             btnHarcama = new Button();
             btnBildirimTest = new Button();
-            lblozet = new Label();
             notifyIcon1 = new NotifyIcon(components);
             timer1 = new System.Windows.Forms.Timer(components);
+            lblOzet = new Label();
             SuspendLayout();
             // 
             // btnCuzdan
@@ -47,7 +47,6 @@
             btnCuzdan.Text = "Cüzdan";
             btnCuzdan.UseVisualStyleBackColor = true;
             btnCuzdan.Click += btnCuzdan_Click;
-
             // 
             // btnListe
             // 
@@ -76,15 +75,6 @@
             btnBildirimTest.Text = "Bildirim Testi";
             btnBildirimTest.UseVisualStyleBackColor = true;
             // 
-            // lblozet
-            // 
-            lblozet.AutoSize = true;
-            lblozet.Location = new Point(261, 96);
-            lblozet.Name = "lblozet";
-            lblozet.Size = new Size(50, 20);
-            lblozet.TabIndex = 4;
-            lblozet.Text = "label1";          
-            // 
             // notifyIcon1
             // 
             notifyIcon1.Text = "notifyIcon1";
@@ -94,19 +84,27 @@
             // 
             timer1.Interval = 60000;
             // 
+            // lblOzet
+            // 
+            lblOzet.AutoSize = true;
+            lblOzet.Location = new Point(290, 164);
+            lblOzet.Name = "lblOzet";
+            lblOzet.Size = new Size(50, 20);
+            lblOzet.TabIndex = 4;
+            lblOzet.Text = "label1";
+            // 
             // AnaForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(lblozet);
+            Controls.Add(lblOzet);
             Controls.Add(btnBildirimTest);
             Controls.Add(btnHarcama);
             Controls.Add(btnListe);
             Controls.Add(btnCuzdan);
             Name = "AnaForm";
             Text = "AnaForm";
-            
             ResumeLayout(false);
             PerformLayout();
         }
@@ -117,8 +115,8 @@
         private Button btnListe;
         private Button btnHarcama;
         private Button btnBildirimTest;
-        private Label lblozet;
         private NotifyIcon notifyIcon1;
         private System.Windows.Forms.Timer timer1;
+        private Label lblOzet;
     }
 }

@@ -1,5 +1,6 @@
 ﻿
 using MarketAlisverisButce.DAL;
+using MarketAlisverisButce.Entities;
 
 namespace MarketAlisverisButce.BLL
 {
