@@ -47,9 +47,9 @@
             // 
             // btnHarcamaYap
             // 
-            btnHarcamaYap.Location = new Point(41, 171);
+            btnHarcamaYap.Location = new Point(150, 242);
             btnHarcamaYap.Name = "btnHarcamaYap";
-            btnHarcamaYap.Size = new Size(138, 34);
+            btnHarcamaYap.Size = new Size(250, 34);
             btnHarcamaYap.TabIndex = 0;
             btnHarcamaYap.Text = "HarcamaYap";
             btnHarcamaYap.UseVisualStyleBackColor = true;
@@ -58,31 +58,31 @@
             // cmbUrun
             // 
             cmbUrun.FormattingEnabled = true;
-            cmbUrun.Location = new Point(28, 12);
+            cmbUrun.Location = new Point(150, 17);
             cmbUrun.Name = "cmbUrun";
-            cmbUrun.Size = new Size(151, 28);
+            cmbUrun.Size = new Size(250, 28);
             cmbUrun.TabIndex = 1;
             cmbUrun.SelectedIndexChanged += cmbUrun_SelectedIndexChanged_1;
             // 
             // txtUrunAdi
             // 
-            txtUrunAdi.Location = new Point(41, 67);
+            txtUrunAdi.Location = new Point(150, 97);
             txtUrunAdi.Name = "txtUrunAdi";
-            txtUrunAdi.Size = new Size(125, 27);
+            txtUrunAdi.Size = new Size(250, 27);
             txtUrunAdi.TabIndex = 2;
             txtUrunAdi.TextChanged += txtUrunAdi_TextChanged;
             // 
             // txtTutar
             // 
-            txtTutar.Location = new Point(41, 119);
+            txtTutar.Location = new Point(150, 163);
             txtTutar.Name = "txtTutar";
-            txtTutar.Size = new Size(125, 27);
+            txtTutar.Size = new Size(250, 27);
             txtTutar.TabIndex = 3;
             txtTutar.TextChanged += txtTutar_TextChanged;
             // 
             // dtpBas
             // 
-            dtpBas.Location = new Point(41, 233);
+            dtpBas.Location = new Point(150, 334);
             dtpBas.Name = "dtpBas";
             dtpBas.Size = new Size(250, 27);
             dtpBas.TabIndex = 4;
@@ -90,7 +90,7 @@
             // 
             // dtpBit
             // 
-            dtpBit.Location = new Point(41, 279);
+            dtpBit.Location = new Point(150, 443);
             dtpBit.Name = "dtpBit";
             dtpBit.Size = new Size(250, 27);
             dtpBit.TabIndex = 5;
@@ -98,25 +98,25 @@
             // 
             // txtArama
             // 
-            txtArama.Location = new Point(41, 327);
+            txtArama.Location = new Point(150, 570);
             txtArama.Name = "txtArama";
-            txtArama.Size = new Size(125, 27);
+            txtArama.Size = new Size(250, 27);
             txtArama.TabIndex = 6;
             txtArama.TextChanged += txtArama_TextChanged;
             // 
             // dgvHarcamalar
             // 
             dgvHarcamalar.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvHarcamalar.Location = new Point(409, 67);
+            dgvHarcamalar.Location = new Point(857, 20);
             dgvHarcamalar.Name = "dgvHarcamalar";
             dgvHarcamalar.RowHeadersWidth = 51;
-            dgvHarcamalar.Size = new Size(519, 457);
+            dgvHarcamalar.Size = new Size(889, 700);
             dgvHarcamalar.TabIndex = 7;
             // 
             // lblKalan
             // 
             lblKalan.AutoSize = true;
-            lblKalan.Location = new Point(70, 398);
+            lblKalan.Location = new Point(260, 660);
             lblKalan.Name = "lblKalan";
             lblKalan.Size = new Size(50, 20);
             lblKalan.TabIndex = 8;
@@ -126,7 +126,7 @@
             // lblTutar
             // 
             lblTutar.AutoSize = true;
-            lblTutar.Location = new Point(282, 20);
+            lblTutar.Location = new Point(624, 20);
             lblTutar.Name = "lblTutar";
             lblTutar.Size = new Size(50, 20);
             lblTutar.TabIndex = 9;
@@ -135,7 +135,7 @@
             // lblUrun
             // 
             lblUrun.AutoSize = true;
-            lblUrun.Location = new Point(283, 74);
+            lblUrun.Location = new Point(624, 195);
             lblUrun.Name = "lblUrun";
             lblUrun.Size = new Size(50, 20);
             lblUrun.TabIndex = 10;
@@ -144,7 +144,7 @@
             // lblUrunAdi
             // 
             lblUrunAdi.AutoSize = true;
-            lblUrunAdi.Location = new Point(286, 129);
+            lblUrunAdi.Location = new Point(624, 363);
             lblUrunAdi.Name = "lblUrunAdi";
             lblUrunAdi.Size = new Size(50, 20);
             lblUrunAdi.TabIndex = 11;
@@ -153,7 +153,7 @@
             // lblBaslangic
             // 
             lblBaslangic.AutoSize = true;
-            lblBaslangic.Location = new Point(286, 374);
+            lblBaslangic.Location = new Point(624, 532);
             lblBaslangic.Name = "lblBaslangic";
             lblBaslangic.Size = new Size(50, 20);
             lblBaslangic.TabIndex = 12;
@@ -162,7 +162,7 @@
             // lblBitis
             // 
             lblBitis.AutoSize = true;
-            lblBitis.Location = new Point(286, 457);
+            lblBitis.Location = new Point(624, 686);
             lblBitis.Name = "lblBitis";
             lblBitis.Size = new Size(50, 20);
             lblBitis.TabIndex = 13;
@@ -172,7 +172,8 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(929, 520);
+            BackColor = SystemColors.ActiveCaption;
+            ClientSize = new Size(1778, 745);
             Controls.Add(lblBitis);
             Controls.Add(lblBaslangic);
             Controls.Add(lblUrunAdi);
