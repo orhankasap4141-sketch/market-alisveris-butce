@@ -65,5 +65,10 @@ namespace MarketAlisverisButce.UI
         {
 
         }
+
+        private void HarcamaForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
