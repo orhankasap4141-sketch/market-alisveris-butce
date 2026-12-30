@@ -37,6 +37,11 @@
             txtArama = new TextBox();
             dgvHarcamalar = new DataGridView();
             lblKalan = new Label();
+            lblTutar = new Label();
+            lblUrun = new Label();
+            lblUrunAdi = new Label();
+            lblBaslangic = new Label();
+            lblBitis = new Label();
             ((System.ComponentModel.ISupportInitialize)dgvHarcamalar).BeginInit();
             SuspendLayout();
             // 
@@ -111,17 +116,68 @@
             // lblKalan
             // 
             lblKalan.AutoSize = true;
-            lblKalan.Location = new Point(45, 376);
+            lblKalan.Location = new Point(70, 398);
             lblKalan.Name = "lblKalan";
             lblKalan.Size = new Size(50, 20);
             lblKalan.TabIndex = 8;
             lblKalan.Text = "label1";
+            lblKalan.Click += lblKalan_Click;
+            // 
+            // lblTutar
+            // 
+            lblTutar.AutoSize = true;
+            lblTutar.Location = new Point(282, 20);
+            lblTutar.Name = "lblTutar";
+            lblTutar.Size = new Size(50, 20);
+            lblTutar.TabIndex = 9;
+            lblTutar.Text = "label1";
+            // 
+            // lblUrun
+            // 
+            lblUrun.AutoSize = true;
+            lblUrun.Location = new Point(283, 74);
+            lblUrun.Name = "lblUrun";
+            lblUrun.Size = new Size(50, 20);
+            lblUrun.TabIndex = 10;
+            lblUrun.Text = "label1";
+            // 
+            // lblUrunAdi
+            // 
+            lblUrunAdi.AutoSize = true;
+            lblUrunAdi.Location = new Point(286, 129);
+            lblUrunAdi.Name = "lblUrunAdi";
+            lblUrunAdi.Size = new Size(50, 20);
+            lblUrunAdi.TabIndex = 11;
+            lblUrunAdi.Text = "label1";
+            // 
+            // lblBaslangic
+            // 
+            lblBaslangic.AutoSize = true;
+            lblBaslangic.Location = new Point(286, 374);
+            lblBaslangic.Name = "lblBaslangic";
+            lblBaslangic.Size = new Size(50, 20);
+            lblBaslangic.TabIndex = 12;
+            lblBaslangic.Text = "label1";
+            // 
+            // lblBitis
+            // 
+            lblBitis.AutoSize = true;
+            lblBitis.Location = new Point(286, 457);
+            lblBitis.Name = "lblBitis";
+            lblBitis.Size = new Size(50, 20);
+            lblBitis.TabIndex = 13;
+            lblBitis.Text = "label1";
             // 
             // HarcamaForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(929, 520);
+            Controls.Add(lblBitis);
+            Controls.Add(lblBaslangic);
+            Controls.Add(lblUrunAdi);
+            Controls.Add(lblUrun);
+            Controls.Add(lblTutar);
             Controls.Add(lblKalan);
             Controls.Add(dgvHarcamalar);
             Controls.Add(txtArama);
@@ -150,5 +206,10 @@
         private TextBox txtArama;
         private DataGridView dgvHarcamalar;
         private Label lblKalan;
+        private Label lblTutar;
+        private Label lblUrun;
+        private Label lblUrunAdi;
+        private Label lblBaslangic;
+        private Label lblBitis;
     }
 }
