@@ -5,13 +5,6 @@ using MySqlConnector;
 
 namespace MarketAlisverisButce.DAL
 {
-    public interface IHarcamaDeposu
-    {
-        void Ekle(Harcama h);
-        List<Harcama> Listele(DateTime? baslangic, DateTime? bitis, string? arama);
-        bool BugunVarMi();
-    }
-
     public class HarcamaDeposu : IHarcamaDeposu
     {
         public void Ekle(Harcama h)
