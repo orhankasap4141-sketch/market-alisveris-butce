@@ -56,6 +56,7 @@
             btnListe.TabIndex = 1;
             btnListe.Text = "Alışveriş Listesi";
             btnListe.UseVisualStyleBackColor = true;
+            btnListe.Click += btnListe_Click;
             // 
             // btnHarcama
             // 
@@ -75,6 +76,7 @@
             btnBildirimTest.TabIndex = 3;
             btnBildirimTest.Text = "Bildirim Testi";
             btnBildirimTest.UseVisualStyleBackColor = true;
+            btnBildirimTest.Click += btnBildirimTest_Click;
             // 
             // notifyIcon1
             // 
