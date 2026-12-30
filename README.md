@@ -16,5 +16,5 @@ https://github.com/orhankasap4141-sketch/market-alisveris-butce.git
 Pano Bağlantısı: 
 https://github.com/users/orhankasap4141-sketch/projects/2/views/2
 
-##Kısa Kullanım
+Kısa Kullanım
 Uygulamayı ilk açtığınızda bu ay için market bütçenizi girmenizi ister. Bütçeyi kaydettikten sonra ana ekranınızda kalan tutarınız görünür. Alışveriş listesi ekranından ürün ekleyip listenizi takip edebilirsiniz. Harcama ekranından aldığınız ürünü ve tutarını girersiniz; tutar cüzdanınızdan düşülür ve kalan paranız güncellenir. Uygulama günde bir kez size "Bugün alışveriş yaptın mı? Bütçenden şu kadar harcanabilir para kaldı" bildirimi gönderir.
