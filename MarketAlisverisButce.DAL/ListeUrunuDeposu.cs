@@ -1,4 +1,5 @@
-﻿using MarketAlisverisButce.Entities;
+﻿using MySqlConnector;
+using MarketAlisverisButce.Entities;
 using System;
 using System.Collections.Generic;
 using System.Text;

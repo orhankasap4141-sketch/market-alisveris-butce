@@ -13,7 +13,10 @@ namespace MarketAlisverisButce.BLL
         public ListeUrunuServisi(IListeUrunuDeposu depo)
         {
             _depo = depo;
+
         }
+        
+        
 
         public IslemSonucu Ekle(string ad, decimal fiyat, int adet, string? kategori)
         {
@@ -35,6 +38,7 @@ namespace MarketAlisverisButce.BLL
             if (urun == null)
                 return IslemSonucu.Hata("Ürün bulunamadı.");
 
+            
             try
             {
                 urun.Guncelle(ad, fiyat, adet);
