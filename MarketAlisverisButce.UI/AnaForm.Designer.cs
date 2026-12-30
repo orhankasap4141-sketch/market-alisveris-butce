@@ -40,42 +40,46 @@
             // 
             // btnCuzdan
             // 
-            btnCuzdan.Location = new Point(30, 12);
+            btnCuzdan.BackColor = SystemColors.ActiveBorder;
+            btnCuzdan.Location = new Point(60, 12);
             btnCuzdan.Name = "btnCuzdan";
-            btnCuzdan.Size = new Size(94, 29);
+            btnCuzdan.Size = new Size(286, 113);
             btnCuzdan.TabIndex = 0;
             btnCuzdan.Text = "Cüzdan";
-            btnCuzdan.UseVisualStyleBackColor = true;
+            btnCuzdan.UseVisualStyleBackColor = false;
             btnCuzdan.Click += btnCuzdan_Click;
             // 
             // btnListe
             // 
-            btnListe.Location = new Point(149, 12);
+            btnListe.BackColor = SystemColors.ActiveBorder;
+            btnListe.Location = new Point(423, 12);
             btnListe.Name = "btnListe";
-            btnListe.Size = new Size(94, 29);
+            btnListe.Size = new Size(280, 113);
             btnListe.TabIndex = 1;
             btnListe.Text = "Alışveriş Listesi";
-            btnListe.UseVisualStyleBackColor = true;
+            btnListe.UseVisualStyleBackColor = false;
             btnListe.Click += btnListe_Click;
             // 
             // btnHarcama
             // 
-            btnHarcama.Location = new Point(261, 12);
+            btnHarcama.BackColor = SystemColors.ActiveBorder;
+            btnHarcama.Location = new Point(798, 12);
             btnHarcama.Name = "btnHarcama";
-            btnHarcama.Size = new Size(94, 29);
+            btnHarcama.Size = new Size(270, 113);
             btnHarcama.TabIndex = 2;
             btnHarcama.Text = "Harcama";
-            btnHarcama.UseVisualStyleBackColor = true;
+            btnHarcama.UseVisualStyleBackColor = false;
             btnHarcama.Click += btnHarcama_Click;
             // 
             // btnBildirimTest
             // 
-            btnBildirimTest.Location = new Point(370, 12);
+            btnBildirimTest.BackColor = Color.LightCoral;
+            btnBildirimTest.Location = new Point(1178, 12);
             btnBildirimTest.Name = "btnBildirimTest";
-            btnBildirimTest.Size = new Size(94, 29);
+            btnBildirimTest.Size = new Size(243, 113);
             btnBildirimTest.TabIndex = 3;
             btnBildirimTest.Text = "Bildirim Testi";
-            btnBildirimTest.UseVisualStyleBackColor = true;
+            btnBildirimTest.UseVisualStyleBackColor = false;
             btnBildirimTest.Click += btnBildirimTest_Click;
             // 
             // notifyIcon1
@@ -90,7 +94,7 @@
             // lblOzet
             // 
             lblOzet.AutoSize = true;
-            lblOzet.Location = new Point(290, 164);
+            lblOzet.Location = new Point(677, 326);
             lblOzet.Name = "lblOzet";
             lblOzet.Size = new Size(50, 20);
             lblOzet.TabIndex = 4;
@@ -100,7 +104,8 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            BackColor = SystemColors.MenuHighlight;
+            ClientSize = new Size(1513, 696);
             Controls.Add(lblOzet);
             Controls.Add(btnBildirimTest);
             Controls.Add(btnHarcama);
