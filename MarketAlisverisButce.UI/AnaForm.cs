@@ -3,6 +3,8 @@ using System.Windows.Forms;
 using MarketAlisverisButce.BLL;
 using MarketAlisverisButce.DAL;
 
+
+
 namespace MarketAlisverisButce.UI
 {
     public partial class AnaForm : Form

@@ -33,57 +33,54 @@
             btnListe = new Button();
             btnHarcama = new Button();
             btnBildirimTest = new Button();
-            lblozet = new Label();
             notifyIcon1 = new NotifyIcon(components);
             timer1 = new System.Windows.Forms.Timer(components);
+            lblOzet = new Label();
             SuspendLayout();
             // 
             // btnCuzdan
             // 
-            btnCuzdan.Location = new Point(30, 12);
+            btnCuzdan.BackColor = SystemColors.ActiveBorder;
+            btnCuzdan.Location = new Point(60, 12);
             btnCuzdan.Name = "btnCuzdan";
-            btnCuzdan.Size = new Size(94, 29);
+            btnCuzdan.Size = new Size(286, 113);
             btnCuzdan.TabIndex = 0;
             btnCuzdan.Text = "Cüzdan";
-            btnCuzdan.UseVisualStyleBackColor = true;
+            btnCuzdan.UseVisualStyleBackColor = false;
             btnCuzdan.Click += btnCuzdan_Click;
-
             // 
             // btnListe
             // 
-            btnListe.Location = new Point(149, 12);
+            btnListe.BackColor = SystemColors.ActiveBorder;
+            btnListe.Location = new Point(423, 12);
             btnListe.Name = "btnListe";
-            btnListe.Size = new Size(94, 29);
+            btnListe.Size = new Size(280, 113);
             btnListe.TabIndex = 1;
             btnListe.Text = "Alışveriş Listesi";
-            btnListe.UseVisualStyleBackColor = true;
+            btnListe.UseVisualStyleBackColor = false;
+            btnListe.Click += btnListe_Click;
             // 
             // btnHarcama
             // 
-            btnHarcama.Location = new Point(261, 12);
+            btnHarcama.BackColor = SystemColors.ActiveBorder;
+            btnHarcama.Location = new Point(798, 12);
             btnHarcama.Name = "btnHarcama";
-            btnHarcama.Size = new Size(94, 29);
+            btnHarcama.Size = new Size(270, 113);
             btnHarcama.TabIndex = 2;
             btnHarcama.Text = "Harcama";
-            btnHarcama.UseVisualStyleBackColor = true;
+            btnHarcama.UseVisualStyleBackColor = false;
+            btnHarcama.Click += btnHarcama_Click;
             // 
             // btnBildirimTest
             // 
-            btnBildirimTest.Location = new Point(370, 12);
+            btnBildirimTest.BackColor = Color.LightCoral;
+            btnBildirimTest.Location = new Point(1178, 12);
             btnBildirimTest.Name = "btnBildirimTest";
-            btnBildirimTest.Size = new Size(94, 29);
+            btnBildirimTest.Size = new Size(243, 113);
             btnBildirimTest.TabIndex = 3;
             btnBildirimTest.Text = "Bildirim Testi";
-            btnBildirimTest.UseVisualStyleBackColor = true;
-            // 
-            // lblozet
-            // 
-            lblozet.AutoSize = true;
-            lblozet.Location = new Point(261, 96);
-            lblozet.Name = "lblozet";
-            lblozet.Size = new Size(50, 20);
-            lblozet.TabIndex = 4;
-            lblozet.Text = "label1";          
+            btnBildirimTest.UseVisualStyleBackColor = false;
+            btnBildirimTest.Click += btnBildirimTest_Click;
             // 
             // notifyIcon1
             // 
@@ -94,19 +91,28 @@
             // 
             timer1.Interval = 60000;
             // 
+            // lblOzet
+            // 
+            lblOzet.AutoSize = true;
+            lblOzet.Location = new Point(677, 326);
+            lblOzet.Name = "lblOzet";
+            lblOzet.Size = new Size(50, 20);
+            lblOzet.TabIndex = 4;
+            lblOzet.Text = "label1";
+            // 
             // AnaForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
-            Controls.Add(lblozet);
+            BackColor = SystemColors.MenuHighlight;
+            ClientSize = new Size(1513, 696);
+            Controls.Add(lblOzet);
             Controls.Add(btnBildirimTest);
             Controls.Add(btnHarcama);
             Controls.Add(btnListe);
             Controls.Add(btnCuzdan);
             Name = "AnaForm";
             Text = "AnaForm";
-            
             ResumeLayout(false);
             PerformLayout();
         }
@@ -117,8 +123,8 @@
         private Button btnListe;
         private Button btnHarcama;
         private Button btnBildirimTest;
-        private Label lblozet;
         private NotifyIcon notifyIcon1;
         private System.Windows.Forms.Timer timer1;
+        private Label lblOzet;
     }
 }

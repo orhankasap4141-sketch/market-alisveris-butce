@@ -48,6 +48,7 @@
             txtButce.Name = "txtButce";
             txtButce.Size = new Size(125, 27);
             txtButce.TabIndex = 1;
+            txtButce.TextChanged += txtButce_TextChanged;
             // 
             // btnKaydet
             // 
@@ -57,6 +58,8 @@
             btnKaydet.TabIndex = 2;
             btnKaydet.Text = "Kaydet";
             btnKaydet.UseVisualStyleBackColor = true;
+            btnKaydet.Click += btnKaydet_Click;
+
             // 
             // CuzdanForm
             // 
@@ -68,9 +71,14 @@
             Controls.Add(lblBilgi);
             Name = "CuzdanForm";
             Text = "CuzdanForm";
-
+            Load += CuzdanForm_Load;
             ResumeLayout(false);
             PerformLayout();
+        }
+
+        private void CuzdanForm_Load(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
         }
 
         #endregion

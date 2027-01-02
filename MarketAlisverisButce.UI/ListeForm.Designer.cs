@@ -61,6 +61,7 @@
             nudAdet.Name = "nudAdet";
             nudAdet.Size = new Size(165, 27);
             nudAdet.TabIndex = 1;
+            nudAdet.ValueChanged += nudAdet_ValueChanged;
             // 
             // txtFiyat
             // 
@@ -210,10 +211,26 @@
             Controls.Add(txtAd);
             Name = "ListeForm";
             Text = "ListeForm";
+            Load += ListeForm_Load;
             ((System.ComponentModel.ISupportInitialize)nudAdet).EndInit();
             ((System.ComponentModel.ISupportInitialize)dgvListe).EndInit();
             ResumeLayout(false);
             PerformLayout();
+        }
+
+        private void txtKategori_TextChanged(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
+        private void ListeForm_Load(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
+        private void nudAdet_ValueChanged(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
         }
 
         #endregion

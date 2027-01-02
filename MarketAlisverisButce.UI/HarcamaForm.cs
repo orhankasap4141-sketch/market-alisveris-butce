@@ -104,5 +104,20 @@ namespace MarketAlisverisButce.UI
         {
 
         }
+
+        private void lblKalan_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblUrunAdi_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

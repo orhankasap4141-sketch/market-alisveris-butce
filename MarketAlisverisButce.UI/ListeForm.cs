@@ -13,8 +13,8 @@ namespace MarketAlisverisButce.UI
 {
     public partial class ListeForm : Form
     {
-        
-            private readonly ListeUrunuServisi _servis = new ListeUrunuServisi(new ListeUrunuDeposu());
+
+        private readonly ListeUrunuServisi _servis = new ListeUrunuServisi(new ListeUrunuDeposu());
 
         public ListeForm()
         {
@@ -80,7 +80,10 @@ namespace MarketAlisverisButce.UI
         private void txtArama_TextChanged(object sender, EventArgs e) => Yenile();
         private void cmbDurum_SelectedIndexChanged(object sender, EventArgs e) => Yenile();
 
-       
+        private void txtAd_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 
 }
