@@ -48,6 +48,7 @@
             txtButce.Name = "txtButce";
             txtButce.Size = new Size(125, 27);
             txtButce.TabIndex = 1;
+            txtButce.TextChanged += txtButce_TextChanged;
             // 
             // btnKaydet
             // 
@@ -58,7 +59,6 @@
             btnKaydet.Text = "Kaydet";
             btnKaydet.UseVisualStyleBackColor = true;
             btnKaydet.Click += btnKaydet_Click;
-
             // 
             // CuzdanForm
             // 

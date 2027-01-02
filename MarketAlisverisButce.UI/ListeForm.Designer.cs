@@ -48,6 +48,7 @@
             txtAd.Name = "txtAd";
             txtAd.Size = new Size(125, 27);
             txtAd.TabIndex = 0;
+            txtAd.TextChanged += txtAd_TextChanged;
             // 
             // nudAdet
             // 

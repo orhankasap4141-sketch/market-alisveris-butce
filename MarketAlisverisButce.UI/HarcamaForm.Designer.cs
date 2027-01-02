@@ -116,7 +116,7 @@
             // lblKalan
             // 
             lblKalan.AutoSize = true;
-            lblKalan.Location = new Point(260, 660);
+            lblKalan.Location = new Point(251, 642);
             lblKalan.Name = "lblKalan";
             lblKalan.Size = new Size(50, 20);
             lblKalan.TabIndex = 8;
@@ -140,6 +140,7 @@
             lblUrun.Size = new Size(50, 20);
             lblUrun.TabIndex = 10;
             lblUrun.Text = "label1";
+            lblUrun.Click += lblUrun_Click;
             // 
             // lblUrunAdi
             // 

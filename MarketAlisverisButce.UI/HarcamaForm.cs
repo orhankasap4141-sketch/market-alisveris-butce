@@ -109,5 +109,10 @@ namespace MarketAlisverisButce.UI
         {
 
         }
+
+        private void lblUrun_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
