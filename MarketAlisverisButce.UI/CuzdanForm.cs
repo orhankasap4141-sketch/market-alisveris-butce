@@ -36,7 +36,10 @@ namespace MarketAlisverisButce.UI
             Goster();
         }
 
-       
+        private void CuzdanForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 
