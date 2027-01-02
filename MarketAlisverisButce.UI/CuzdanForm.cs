@@ -36,7 +36,10 @@ namespace MarketAlisverisButce.UI
             Goster();
         }
 
-       
+        private void txtButce_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 

@@ -44,37 +44,38 @@
             // 
             // txtAd
             // 
-            txtAd.Location = new Point(53, 28);
+            txtAd.Location = new Point(59, 26);
             txtAd.Name = "txtAd";
-            txtAd.Size = new Size(125, 27);
+            txtAd.Size = new Size(173, 27);
             txtAd.TabIndex = 0;
             // 
             // nudAdet
             // 
-            nudAdet.Location = new Point(59, 93);
+            nudAdet.Location = new Point(59, 113);
             nudAdet.Name = "nudAdet";
-            nudAdet.Size = new Size(150, 27);
+            nudAdet.Size = new Size(173, 27);
             nudAdet.TabIndex = 1;
+            nudAdet.ValueChanged += nudAdet_ValueChanged;
             // 
             // txtFiyat
             // 
-            txtFiyat.Location = new Point(54, 146);
+            txtFiyat.Location = new Point(59, 197);
             txtFiyat.Name = "txtFiyat";
-            txtFiyat.Size = new Size(125, 27);
+            txtFiyat.Size = new Size(173, 27);
             txtFiyat.TabIndex = 2;
             // 
             // txtKategori
             // 
-            txtKategori.Location = new Point(58, 199);
+            txtKategori.Location = new Point(59, 288);
             txtKategori.Name = "txtKategori";
-            txtKategori.Size = new Size(125, 27);
+            txtKategori.Size = new Size(173, 27);
             txtKategori.TabIndex = 3;
             // 
             // btnEkle
             // 
-            btnEkle.Location = new Point(70, 271);
+            btnEkle.Location = new Point(162, 421);
             btnEkle.Name = "btnEkle";
-            btnEkle.Size = new Size(94, 29);
+            btnEkle.Size = new Size(171, 83);
             btnEkle.TabIndex = 4;
             btnEkle.Text = "Ekle";
             btnEkle.UseVisualStyleBackColor = true;
@@ -82,9 +83,9 @@
             // 
             // btnGuncelle
             // 
-            btnGuncelle.Location = new Point(74, 330);
+            btnGuncelle.Location = new Point(379, 421);
             btnGuncelle.Name = "btnGuncelle";
-            btnGuncelle.Size = new Size(94, 29);
+            btnGuncelle.Size = new Size(166, 83);
             btnGuncelle.TabIndex = 5;
             btnGuncelle.Text = "Güncelle";
             btnGuncelle.UseVisualStyleBackColor = true;
@@ -92,9 +93,9 @@
             // 
             // btnSil
             // 
-            btnSil.Location = new Point(80, 381);
+            btnSil.Location = new Point(281, 550);
             btnSil.Name = "btnSil";
-            btnSil.Size = new Size(94, 29);
+            btnSil.Size = new Size(171, 83);
             btnSil.TabIndex = 6;
             btnSil.Text = "Sil";
             btnSil.UseVisualStyleBackColor = true;
@@ -102,35 +103,35 @@
             // 
             // txtArama
             // 
-            txtArama.Location = new Point(358, 26);
+            txtArama.Location = new Point(428, 113);
             txtArama.Name = "txtArama";
-            txtArama.Size = new Size(125, 27);
+            txtArama.Size = new Size(173, 27);
             txtArama.TabIndex = 7;
             txtArama.TextChanged += txtArama_TextChanged;
             // 
             // cmbDurum
             // 
             cmbDurum.FormattingEnabled = true;
-            cmbDurum.Location = new Point(379, 88);
+            cmbDurum.Location = new Point(428, 196);
             cmbDurum.Name = "cmbDurum";
-            cmbDurum.Size = new Size(151, 28);
+            cmbDurum.Size = new Size(173, 28);
             cmbDurum.TabIndex = 8;
             cmbDurum.SelectedIndexChanged += cmbDurum_SelectedIndexChanged;
             // 
             // dgvListe
             // 
             dgvListe.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvListe.Location = new Point(426, 209);
+            dgvListe.Location = new Point(863, 53);
             dgvListe.Name = "dgvListe";
             dgvListe.RowHeadersWidth = 51;
-            dgvListe.Size = new Size(300, 188);
+            dgvListe.Size = new Size(878, 644);
             dgvListe.TabIndex = 9;
             // 
             // ListeForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(1803, 777);
             Controls.Add(dgvListe);
             Controls.Add(cmbDurum);
             Controls.Add(txtArama);
@@ -143,10 +144,26 @@
             Controls.Add(txtAd);
             Name = "ListeForm";
             Text = "ListeForm";
+            Load += ListeForm_Load;
             ((System.ComponentModel.ISupportInitialize)nudAdet).EndInit();
             ((System.ComponentModel.ISupportInitialize)dgvListe).EndInit();
             ResumeLayout(false);
             PerformLayout();
+        }
+
+        private void txtKategori_TextChanged(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
+        private void ListeForm_Load(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
+        private void nudAdet_ValueChanged(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
         }
 
         #endregion
