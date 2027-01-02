@@ -89,6 +89,16 @@ namespace MarketAlisverisButce.UI
         {
 
         }
+
+        private void txtAd_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtKategori_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 
 }
