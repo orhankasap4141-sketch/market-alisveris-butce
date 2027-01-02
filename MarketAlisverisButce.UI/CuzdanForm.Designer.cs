@@ -78,7 +78,7 @@
 
         private void CuzdanForm_Load(object sender, EventArgs e)
         {
-            throw new NotImplementedException();
+            
         }
 
         #endregion
