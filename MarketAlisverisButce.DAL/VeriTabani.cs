@@ -13,7 +13,8 @@ namespace MarketAlisverisButce.DAL
         {
             if (_cumle != null) return _cumle;
 
-            var yol = Path.Combine(AppContext.BaseDirectory, "appsettings.json");
+            var dalYolu = Path.GetDirectoryName(typeof(VeriTabani).Assembly.Location)!;
+            var yol = Path.Combine(dalYolu, "appsettings.json");
             using var doc = JsonDocument.Parse(File.ReadAllText(yol));
             _cumle = doc.RootElement
                 .GetProperty("ConnectionStrings")
