@@ -151,6 +151,21 @@
             PerformLayout();
         }
 
+        private void txtKategori_TextChanged(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
+        private void ListeForm_Load(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
+        private void nudAdet_ValueChanged(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
         #endregion
 
         private TextBox txtAd;
