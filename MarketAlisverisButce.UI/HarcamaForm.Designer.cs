@@ -37,17 +37,18 @@
             txtArama = new TextBox();
             dgvHarcamalar = new DataGridView();
             lblKalan = new Label();
-            lblTutar = new Label();
-            lblUrun = new Label();
-            lblUrunAdi = new Label();
-            lblBaslangic = new Label();
-            lblBitis = new Label();
+            label1 = new Label();
+            label2 = new Label();
+            label3 = new Label();
+            label4 = new Label();
+            label5 = new Label();
+            label6 = new Label();
             ((System.ComponentModel.ISupportInitialize)dgvHarcamalar).BeginInit();
             SuspendLayout();
             // 
             // btnHarcamaYap
             // 
-            btnHarcamaYap.Location = new Point(150, 242);
+            btnHarcamaYap.Location = new Point(150, 362);
             btnHarcamaYap.Name = "btnHarcamaYap";
             btnHarcamaYap.Size = new Size(250, 34);
             btnHarcamaYap.TabIndex = 0;
@@ -58,7 +59,7 @@
             // cmbUrun
             // 
             cmbUrun.FormattingEnabled = true;
-            cmbUrun.Location = new Point(150, 17);
+            cmbUrun.Location = new Point(150, 64);
             cmbUrun.Name = "cmbUrun";
             cmbUrun.Size = new Size(250, 28);
             cmbUrun.TabIndex = 1;
@@ -66,7 +67,7 @@
             // 
             // txtUrunAdi
             // 
-            txtUrunAdi.Location = new Point(150, 97);
+            txtUrunAdi.Location = new Point(150, 160);
             txtUrunAdi.Name = "txtUrunAdi";
             txtUrunAdi.Size = new Size(250, 27);
             txtUrunAdi.TabIndex = 2;
@@ -74,7 +75,7 @@
             // 
             // txtTutar
             // 
-            txtTutar.Location = new Point(150, 163);
+            txtTutar.Location = new Point(150, 275);
             txtTutar.Name = "txtTutar";
             txtTutar.Size = new Size(250, 27);
             txtTutar.TabIndex = 3;
@@ -82,7 +83,7 @@
             // 
             // dtpBas
             // 
-            dtpBas.Location = new Point(150, 334);
+            dtpBas.Location = new Point(150, 489);
             dtpBas.Name = "dtpBas";
             dtpBas.Size = new Size(250, 27);
             dtpBas.TabIndex = 4;
@@ -90,7 +91,7 @@
             // 
             // dtpBit
             // 
-            dtpBit.Location = new Point(150, 443);
+            dtpBit.Location = new Point(502, 489);
             dtpBit.Name = "dtpBit";
             dtpBit.Size = new Size(250, 27);
             dtpBit.TabIndex = 5;
@@ -98,7 +99,7 @@
             // 
             // txtArama
             // 
-            txtArama.Location = new Point(150, 570);
+            txtArama.Location = new Point(515, 160);
             txtArama.Name = "txtArama";
             txtArama.Size = new Size(250, 27);
             txtArama.TabIndex = 6;
@@ -116,58 +117,67 @@
             // lblKalan
             // 
             lblKalan.AutoSize = true;
-            lblKalan.Location = new Point(251, 642);
+            lblKalan.Location = new Point(426, 615);
             lblKalan.Name = "lblKalan";
             lblKalan.Size = new Size(50, 20);
             lblKalan.TabIndex = 8;
             lblKalan.Text = "label1";
             lblKalan.Click += lblKalan_Click;
             // 
-            // lblTutar
+            // label1
             // 
-            lblTutar.AutoSize = true;
-            lblTutar.Location = new Point(624, 20);
-            lblTutar.Name = "lblTutar";
-            lblTutar.Size = new Size(50, 20);
-            lblTutar.TabIndex = 9;
-            lblTutar.Text = "label1";
+            label1.AutoSize = true;
+            label1.Location = new Point(159, 30);
+            label1.Name = "label1";
+            label1.Size = new Size(128, 20);
+            label1.TabIndex = 9;
+            label1.Text = "Ürünlerinin Listesi:";
             // 
-            // lblUrun
+            // label2
             // 
-            lblUrun.AutoSize = true;
-            lblUrun.Location = new Point(624, 195);
-            lblUrun.Name = "lblUrun";
-            lblUrun.Size = new Size(50, 20);
-            lblUrun.TabIndex = 10;
-            lblUrun.Text = "label1";
-            lblUrun.Click += lblUrun_Click;
+            label2.AutoSize = true;
+            label2.Location = new Point(159, 125);
+            label2.Name = "label2";
+            label2.Size = new Size(74, 20);
+            label2.TabIndex = 10;
+            label2.Text = "Ürün Adı: ";
+            label2.Click += label2_Click;
             // 
-            // lblUrunAdi
+            // label3
             // 
-            lblUrunAdi.AutoSize = true;
-            lblUrunAdi.Location = new Point(624, 363);
-            lblUrunAdi.Name = "lblUrunAdi";
-            lblUrunAdi.Size = new Size(50, 20);
-            lblUrunAdi.TabIndex = 11;
-            lblUrunAdi.Text = "label1";
+            label3.AutoSize = true;
+            label3.Location = new Point(159, 242);
+            label3.Name = "label3";
+            label3.Size = new Size(50, 20);
+            label3.TabIndex = 11;
+            label3.Text = "Tutar: ";
             // 
-            // lblBaslangic
+            // label4
             // 
-            lblBaslangic.AutoSize = true;
-            lblBaslangic.Location = new Point(624, 532);
-            lblBaslangic.Name = "lblBaslangic";
-            lblBaslangic.Size = new Size(50, 20);
-            lblBaslangic.TabIndex = 12;
-            lblBaslangic.Text = "label1";
+            label4.AutoSize = true;
+            label4.Location = new Point(159, 455);
+            label4.Name = "label4";
+            label4.Size = new Size(118, 20);
+            label4.TabIndex = 12;
+            label4.Text = "Başlangıç Tarihi: ";
             // 
-            // lblBitis
+            // label5
             // 
-            lblBitis.AutoSize = true;
-            lblBitis.Location = new Point(624, 686);
-            lblBitis.Name = "lblBitis";
-            lblBitis.Size = new Size(50, 20);
-            lblBitis.TabIndex = 13;
-            lblBitis.Text = "label1";
+            label5.AutoSize = true;
+            label5.Location = new Point(515, 455);
+            label5.Name = "label5";
+            label5.Size = new Size(83, 20);
+            label5.TabIndex = 13;
+            label5.Text = "Bitiş Tarihi: ";
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Location = new Point(515, 125);
+            label6.Name = "label6";
+            label6.Size = new Size(91, 20);
+            label6.TabIndex = 14;
+            label6.Text = "Ürün Arama:";
             // 
             // HarcamaForm
             // 
@@ -175,11 +185,12 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ActiveCaption;
             ClientSize = new Size(1778, 745);
-            Controls.Add(lblBitis);
-            Controls.Add(lblBaslangic);
-            Controls.Add(lblUrunAdi);
-            Controls.Add(lblUrun);
-            Controls.Add(lblTutar);
+            Controls.Add(label6);
+            Controls.Add(label5);
+            Controls.Add(label4);
+            Controls.Add(label3);
+            Controls.Add(label2);
+            Controls.Add(label1);
             Controls.Add(lblKalan);
             Controls.Add(dgvHarcamalar);
             Controls.Add(txtArama);
@@ -208,10 +219,11 @@
         private TextBox txtArama;
         private DataGridView dgvHarcamalar;
         private Label lblKalan;
-        private Label lblTutar;
-        private Label lblUrun;
-        private Label lblUrunAdi;
-        private Label lblBaslangic;
-        private Label lblBitis;
+        private Label label1;
+        private Label label2;
+        private Label label3;
+        private Label label4;
+        private Label label5;
+        private Label label6;
     }
 }
