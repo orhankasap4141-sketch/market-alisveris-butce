@@ -76,6 +76,11 @@
             PerformLayout();
         }
 
+        private void CuzdanForm_Load(object sender, EventArgs e)
+        {
+            
+        }
+
         #endregion
 
         private Label lblBilgi;
