@@ -38,27 +38,20 @@
             txtArama = new TextBox();
             cmbDurum = new ComboBox();
             dgvListe = new DataGridView();
-            label1 = new Label();
-            label2 = new Label();
-            label3 = new Label();
-            label4 = new Label();
-            label5 = new Label();
-            label6 = new Label();
             ((System.ComponentModel.ISupportInitialize)nudAdet).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dgvListe).BeginInit();
             SuspendLayout();
             // 
             // txtAd
             // 
-            txtAd.Location = new Point(59, 76);
+            txtAd.Location = new Point(59, 26);
             txtAd.Name = "txtAd";
             txtAd.Size = new Size(173, 27);
             txtAd.TabIndex = 0;
-            txtAd.TextChanged += txtAd_TextChanged;
             // 
             // nudAdet
             // 
-            nudAdet.Location = new Point(59, 162);
+            nudAdet.Location = new Point(59, 113);
             nudAdet.Name = "nudAdet";
             nudAdet.Size = new Size(173, 27);
             nudAdet.TabIndex = 1;
@@ -66,18 +59,17 @@
             // 
             // txtFiyat
             // 
-            txtFiyat.Location = new Point(61, 251);
+            txtFiyat.Location = new Point(59, 197);
             txtFiyat.Name = "txtFiyat";
             txtFiyat.Size = new Size(173, 27);
             txtFiyat.TabIndex = 2;
             // 
             // txtKategori
             // 
-            txtKategori.Location = new Point(61, 334);
+            txtKategori.Location = new Point(59, 288);
             txtKategori.Name = "txtKategori";
             txtKategori.Size = new Size(173, 27);
             txtKategori.TabIndex = 3;
-            txtKategori.TextChanged += txtKategori_TextChanged;
             // 
             // btnEkle
             // 
@@ -111,7 +103,7 @@
             // 
             // txtArama
             // 
-            txtArama.Location = new Point(428, 76);
+            txtArama.Location = new Point(428, 113);
             txtArama.Name = "txtArama";
             txtArama.Size = new Size(173, 27);
             txtArama.TabIndex = 7;
@@ -120,7 +112,7 @@
             // cmbDurum
             // 
             cmbDurum.FormattingEnabled = true;
-            cmbDurum.Location = new Point(428, 162);
+            cmbDurum.Location = new Point(428, 196);
             cmbDurum.Name = "cmbDurum";
             cmbDurum.Size = new Size(173, 28);
             cmbDurum.TabIndex = 8;
@@ -135,72 +127,11 @@
             dgvListe.Size = new Size(878, 644);
             dgvListe.TabIndex = 9;
             // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(59, 53);
-            label1.Name = "label1";
-            label1.Size = new Size(74, 20);
-            label1.TabIndex = 10;
-            label1.Text = "Ürün Adı: ";
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Location = new Point(59, 139);
-            label2.Name = "label2";
-            label2.Size = new Size(48, 20);
-            label2.TabIndex = 11;
-            label2.Text = "Adet: ";
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Location = new Point(61, 228);
-            label3.Name = "label3";
-            label3.Size = new Size(43, 20);
-            label3.TabIndex = 12;
-            label3.Text = "Fiyat:";
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Location = new Point(61, 311);
-            label4.Name = "label4";
-            label4.Size = new Size(118, 20);
-            label4.TabIndex = 13;
-            label4.Text = "Ürün Kategorisi: ";
-            // 
-            // label5
-            // 
-            label5.AutoSize = true;
-            label5.Location = new Point(428, 53);
-            label5.Name = "label5";
-            label5.Size = new Size(95, 20);
-            label5.TabIndex = 14;
-            label5.Text = "Ürün Arama: ";
-            // 
-            // label6
-            // 
-            label6.AutoSize = true;
-            label6.Location = new Point(428, 139);
-            label6.Name = "label6";
-            label6.Size = new Size(120, 20);
-            label6.TabIndex = 15;
-            label6.Text = "Ürünün Durumu: ";
-            // 
             // ListeForm
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(0, 192, 192);
             ClientSize = new Size(1803, 777);
-            Controls.Add(label6);
-            Controls.Add(label5);
-            Controls.Add(label4);
-            Controls.Add(label3);
-            Controls.Add(label2);
-            Controls.Add(label1);
             Controls.Add(dgvListe);
             Controls.Add(cmbDurum);
             Controls.Add(txtArama);
@@ -220,6 +151,21 @@
             PerformLayout();
         }
 
+        private void txtKategori_TextChanged(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
+        private void ListeForm_Load(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
+        private void nudAdet_ValueChanged(object sender, EventArgs e)
+        {
+            throw new NotImplementedException();
+        }
+
         #endregion
 
         private TextBox txtAd;
@@ -232,11 +178,5 @@
         private TextBox txtArama;
         private ComboBox cmbDurum;
         private DataGridView dgvListe;
-        private Label label1;
-        private Label label2;
-        private Label label3;
-        private Label label4;
-        private Label label5;
-        private Label label6;
     }
 }
