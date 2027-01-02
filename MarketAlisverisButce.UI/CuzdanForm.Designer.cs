@@ -64,12 +64,14 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.SkyBlue;
             ClientSize = new Size(800, 450);
             Controls.Add(btnKaydet);
             Controls.Add(txtButce);
             Controls.Add(lblBilgi);
             Name = "CuzdanForm";
             Text = "CuzdanForm";
+            Load += CuzdanForm_Load;
             ResumeLayout(false);
             PerformLayout();
         }
