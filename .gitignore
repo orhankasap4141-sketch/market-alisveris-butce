@@ -427,6 +427,7 @@ FodyWeavers.xsd
 bin/
 obj/
 .vs/
-appsettings.json
-appsettings.example.json
+**/appsettings.json
+!**/appsettings.example.json
+
 
